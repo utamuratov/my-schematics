@@ -1,0 +1,22 @@
+{
+    "$schema": "http://json-schema.org/schema",
+    "$id": "MyComponent",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Komponent nomi",
+            "$default": {
+                "$source": "argv",
+                "index": 0
+            }
+        },
+        "path": {
+            "type": "string",
+            "description": "Komponentni qayerga yaratish"
+        }
+    },
+    "required": [
+        "name"
+    ]
+}

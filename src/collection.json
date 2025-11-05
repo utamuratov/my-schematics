@@ -1,0 +1,10 @@
+{
+  "$schema": "../node_modules/@angular-devkit/schematics/collection-schema.json",
+  "schematics": {
+    "my-component": {
+      "description": "Oddiy komponent yaratadi",
+      "factory": "./my-component/index#myComponent",
+      "schema": "./my-component/schema.json"
+    }
+  }
+}
